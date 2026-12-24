@@ -1,0 +1,2 @@
+{"https://raw.githubusercontent.com/enzonotario/dolarapi.com/main/datos/bo/v1/dolares/index.json": [{"moneda": "USD", "casa": "oficial", "nombre": "Oficial", "compra": 11.68, "venta": 11.68, "fechaActualizacion": "2026-12-24T00:00:00.000Z"}, {"moneda": "USD", "casa": "binance", "nombre": "Binance", "compra": 11.76, "venta": 11.8, "fechaActualizacion": "2026-12-24T16:06:38.859Z"}],
+"https://raw.githubusercontent.com/enzonotario/dolarapi.com/main/datos/co/v1/trm/index.json": {"unidad": "COP", "nombre": "TRM", "valor": 3450.9, "fechaActualizacion": "2026-12-24T00:00:00.000Z"}}

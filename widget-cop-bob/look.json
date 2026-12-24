@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "how many bolivianos an amount in Colombian pesos is today, at the official and the parallel rate; type the amount without opening an app", "asked": "", "theme": false, "build": "rates",
+"things": ["calculator keys", "banknotes", "exchange house board", "price tag", "coins", "receipt"],
+"ideas": [
+{"name": "Pocket calculator", "body": "flat keypad beside a big result, deep green ground, pale mint keys", "holds": "result is the bolivianos, keys type the pesos", "detail": "no display frame, no operators", "own": false, "ground": "#0B5A40 #1A7354 #FFFFFF #BDEBD5; dark #0A2A20", "type": "default", "rows": "banknote value left, bolivianos right", "fit": 5, "calm": false},
+{"name": "Exchange board", "body": "two rate rows on a navy board with bright yellow figures", "holds": "rows are the official and parallel results", "detail": "no flags, no LEDs", "own": false, "ground": "#12284C #F4D35E #FFFFFF; dark #0B1830", "type": "default", "rows": "rate name left, amount right", "fit": 3, "calm": false},
+{"name": "Price tag", "body": "a coral tag shape with the price in both currencies", "holds": "tag holds the converted price", "detail": "no string, no barcode", "own": false, "ground": "#FFE3DA #E4572E #3A1A10; dark #2E1710", "type": "rounded", "rows": "small tags with amounts", "fit": 3, "calm": false},
+{"name": "White card", "body": "white card, ink and gray text, one green for the result", "holds": "large number is the bolivianos", "detail": "no shape but the keys", "own": false, "ground": "#FFFFFF #15211B #6B756F #0B6B4B; dark #151917", "type": "default", "rows": "plain rows, amount right", "fit": 4, "calm": true}
+]}
